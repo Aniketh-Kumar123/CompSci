@@ -1,4 +1,4 @@
 i# CompSci
 
-Today is Seotember 9th, 2025
+Shoutout Nikkol and Raechel
 
